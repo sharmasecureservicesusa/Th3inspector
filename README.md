@@ -1,11 +1,12 @@
+## 🚀🚀🔥🔥🔥CHECK MY NEW PRO PRIVATE TOOL 🔥🔥🔥🔥🚀🚀(https://XAttackerV50.Pro)
+
+
 <h2>Th3inspector Tool 🕵️</h2>
 <img align="left" width="120" height="120" src="https://i.imgur.com/63TSBiM.png">
 <p>Th3inspector 🕵️ best tool for Information Gathering 🔎<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⭐ All in one tool for Information Gathering ⭐ </p>
 <a href="https://github.com/Moham3dRiahi/Th3inspector"><img src="https://img.shields.io/badge/Th3inspector-1.9-brightgreen.svg" alt="Version" data-canonical-src="https://img.shields.io/badge/Th3inspector-1.9-brightgreen.svg?maxAge=259200" style="max-width:100%;"></a>
 <a href="https://github.com/Moham3dRiahi/Th3inspector"><img src="https://img.shields.io/badge/Supported%20OS-Linux%2FWindows%2FmacOS-brightgreengreen.svg" alt="Build" data-canonical-src="https://img.shields.io/badge/Supported%20OS-Linux%2FWindows%2FmacOS-brightgreengreen.svg" style="max-width:100%;"></a>
 <a href="https://github.com/Moham3dRiahi/Th3inspector/blob/master/LICENSE"><img src="https://img.shields.io/packagist/l/doctrine/orm.svg" alt="Build" data-canonical-src="https://img.shields.io/packagist/l/doctrine/orm.svg" style="max-width:100%;"></a><br>
-<hr><h2>📣 🔥 Finally My New Private Tool 🔥 📣</h2>
-<h2>🌟 <a href="https://github.com/Moham3dRiahi/XAttacker/blob/master/Premium.md">XAttacker v10 Tool Premium</a> 🌟</h2>
 <hr>
 <h4>Th3inspector 🕵️ best tool for Information Gathering 🔎</h4>
 <img src="https://i.imgur.com/Q81YJCU.png" data-canonical-src="https://i.imgur.com/niFwcaM.png" width="700" height="470">
@@ -132,15 +133,18 @@
 ``perl Th3inspector.pl -c example.com``
 
 <hr>
-<h2>BUG ?</h2>
-<h2>📣 My New Private Tool 📣</h2>
-[XAttacker v10 Tool ☣ Website Vulnerability Scanner & Auto Exploiter](https://youtu.be/clYspp2G2jA)
+
+## Donations
+
+Found XATTACKER cool? just drop a THANK YOU 
+this will motivate me to create more exciting stuffs for you
+
 <hr>
+
 <h2>📧 Contact</h2>
-<lh3>You Want Ask About All My Tools Or Buy Tools/Exploits Private Add Me On : </h3><br>
- ICQ : moham3driahi <br>Telegram : moham3driahi <br>E-mail : moham3driahi@gmail.com
-<hr>
-<hr>
+<h3>You Want ASK About All My TOOLS Or BUY Tools/Exploits Private THIS IS ALL MY LINKS : </h3><br>
+<h3>SCAN OR CLICK ON THE IMAGE</h3><br>
+<p><a href="https://allmylinks.com/mr-moham3driahi"><img src="https://i.ibb.co/JFhFSqL/photo-2023-10-08-22-05-20.jpg" width="200" height="200" /></p></a>
 
 
 ## Installation [Linux](https://wikipedia.org/wiki/Linux) [![alt tag](http://icons.iconarchive.com/icons/dakirby309/simply-styled/32/OS-Linux-icon.png)](https://fr.wikipedia.org/wiki/Linux)
